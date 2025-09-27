@@ -1,0 +1,9 @@
+{
+  "chainId": 101,
+  "address": "5tcYv6kEBa2YyWmaXWgXtwbgzFMg9x4yCcGsWqnJpump",
+  "symbol": "SILV",
+  "name": "SilvVibe",
+  "decimals": 9,
+  "logoURI": "https://ipfs.io/ipfs/QmQQVsZiheeMVHRcR4aLsbBp7GfQHnXHCeK6MZ9sbp1Aq",
+  "tags": ["community", "meme", "silver"]
+}
